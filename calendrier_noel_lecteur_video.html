@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Christmas Advent Calendar</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;padding:24px 14px;font-family:Arial,sans-serif;color:#fff;
+background:linear-gradient(145deg,#082d20,#07552e 55%,#123c2a);min-height:100vh}
+header{text-align:center;max-width:850px;margin:0 auto 24px}
+h1{font-size:clamp(2rem,6vw,3.2rem);color:#ffdf80;margin:10px 0}
+.subtitle{letter-spacing:2px;font-weight:bold}
+.intro{line-height:1.6;max-width:650px;margin:12px auto}
+.calendar{max-width:950px;margin:auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.door{min-height:125px;border:3px solid #f4d36a;border-radius:15px;
+background:linear-gradient(145deg,#c52a36,#8f1422);color:white;text-decoration:none;
+display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;
+padding:10px;text-align:center;box-shadow:0 5px 0 #5c1019;transition:.15s}
+.door:nth-child(3n){background:linear-gradient(145deg,#e1ae35,#a66b12);color:#183b29}
+.door:nth-child(4n){background:linear-gradient(145deg,#187443,#07552e);color:white}
+.door:hover,.door:focus{transform:translateY(-3px);outline:3px solid white}
+.number{font-size:2rem;font-weight:bold}
+.label{font-weight:bold;font-size:.95rem}
+.hint{font-size:.72rem;letter-spacing:1px}
+footer{text-align:center;margin:28px auto 10px;color:#f8e9c2}
+.note{font-size:.82rem;color:#f8e9c2;max-width:800px;margin:16px auto;text-align:center;line-height:1.5}
+@media(max-width:600px){.calendar{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.door{min-height:115px;padding:8px}.label{font-size:.82rem}}
+</style>
+</head>
+<body>
+<header>
+<div style="font-size:2.3rem">❄️ 🎅 🎁 ⭐</div>
+<h1>Christmas Advent Calendar</h1>
+<div class="subtitle">24 DAYS • 24 VIDEOS • ONE CHRISTMAS!</div>
+<p class="intro">Welcome! Open one door every day and enjoy a short Christmas video in English. Discover British adverts, Christmas traditions, food, music and festive stories. Merry Christmas!</p>
+</header>
+<main class="calendar">
+
+      <a class="door" href="#" onclick="openVideo('Vidéo 1', 'videos/video1.mp4'); return false;">
+        <span class="number">1</span>
+        <span class="label">British Christmas advert</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="#" onclick="openVideo('Vidéo 2', 'videos/video2.mp4'); return false;">
+        <span class="number">2</span>
+        <span class="label">John Lewis Christmas advert</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="#" onclick="openVideo('Vidéo 3', 'videos/video3.mp4'); return false;">
+        <span class="number">3</span>
+        <span class="label">Christmas lights in London</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="#" onclick="openVideo('Vidéo 4', 'videos/video4.mp4'); return false;">
+        <span class="number">4</span>
+        <span class="label">Christmas crackers</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="#" onclick="openVideo('Vidéo 5', 'videos/video5.mp4'); return false;">
+        <span class="number">5</span>
+        <span class="label">Coca-Cola Christmas advert</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="#" onclick="openVideo('Vidéo 6', 'videos/video6.mp4'); return false;">
+        <span class="number">6</span>
+        <span class="label">Making mince pies</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="#" onclick="openVideo('Vidéo 7', 'videos/video7.mp4'); return false;">
+        <span class="number">7</span>
+        <span class="label">Christmas jumpers</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="#" onclick="openVideo('Vidéo 8', 'videos/video8.mp4'); return false;">
+        <span class="number">8</span>
+        <span class="label">Father Christmas in Britain</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="#" onclick="openVideo('Vidéo 9', 'videos/video9.mp4'); return false;">
+        <span class="number">9</span>
+        <span class="label">Sainsbury's Christmas advert</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="#" onclick="openVideo('Vidéo 10', 'videos/video10.mp4'); return false;">
+        <span class="number">10</span>
+        <span class="label">Decorating a Christmas tree</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="#" onclick="openVideo('Vidéo 11', 'videos/video11.mp4'); return false;">
+        <span class="number">11</span>
+        <span class="label">Christmas pudding</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="#" onclick="openVideo('Vidéo 12', 'videos/video12.mp4'); return false;">
+        <span class="number">12</span>
+        <span class="label">Christmas songs</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="#" onclick="openVideo('Vidéo 13', 'videos/video13.mp4'); return false;">
+        <span class="number">13</span>
+        <span class="label">A British Christmas dinner</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="#" onclick="openVideo('Vidéo 14', 'videos/video14.mp4'); return false;">
+        <span class="number">14</span>
+        <span class="label">Aldi Kevin the Carrot</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="#" onclick="openVideo('Vidéo 15', 'videos/video15.mp4'); return false;">
+        <span class="number">15</span>
+        <span class="label">Christmas stockings</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="#" onclick="openVideo('Vidéo 16', 'videos/video16.mp4'); return false;">
+        <span class="number">16</span>
+        <span class="label">Christmas in London</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="#" onclick="openVideo('Vidéo 17', 'videos/video17.mp4'); return false;">
+        <span class="number">17</span>
+        <span class="label">Boxing Day</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="#" onclick="openVideo('Vidéo 18', 'videos/video18.mp4'); return false;">
+        <span class="number">18</span>
+        <span class="label">Christmas sweets</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="#" onclick="openVideo('Vidéo 19', 'videos/video19.mp4'); return false;">
+        <span class="number">19</span>
+        <span class="label">A Christmas animation</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="#" onclick="openVideo('Vidéo 20', 'videos/video20.mp4'); return false;">
+        <span class="number">20</span>
+        <span class="label">Christmas markets</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="#" onclick="openVideo('Vidéo 21', 'videos/video21.mp4'); return false;">
+        <span class="number">21</span>
+        <span class="label">Reindeer and Santa</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="#" onclick="openVideo('Vidéo 22', 'videos/video22.mp4'); return false;">
+        <span class="number">22</span>
+        <span class="label">Christmas carols</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="#" onclick="openVideo('Vidéo 23', 'videos/video23.mp4'); return false;">
+        <span class="number">23</span>
+        <span class="label">A Christmas story</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+
+      <a class="door" href="#" onclick="openVideo('Vidéo 24', 'videos/video24.mp4'); return false;">
+        <span class="number">24</span>
+        <span class="label">Merry Christmas!</span>
+        <span class="hint">▶ WATCH VIDEO</span>
+      </a>
+</main>
+<p class="note">Video tip: choose a video that is no longer than 2 minutes. YouTube search results can change, so check the duration before showing a video to the class.</p>
+<footer>🎄 Merry Christmas! 🎄</footer>
+
+<div id="videoModal" class="video-modal" aria-hidden="true">
+  <div class="video-panel" role="dialog" aria-modal="true" aria-labelledby="videoTitle">
+    <button class="close-video" type="button" aria-label="Fermer" onclick="closeVideo()">✕</button>
+    <h2 id="videoTitle">Vidéo de Noël</h2>
+    <video id="videoPlayer" controls playsinline preload="metadata">
+      Ton navigateur ne peut pas lire cette vidéo.
+    </video>
+    <p id="videoMessage">La vidéo se lancera ici, directement sur le site.</p>
+  </div>
+</div>
+<style>
+.video-modal{display:none;position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.88);
+  align-items:center;justify-content:center;padding:18px}
+.video-modal.open{display:flex}
+.video-panel{position:relative;width:min(900px,100%);background:#102b20;border:2px solid #f4d36a;
+  border-radius:18px;padding:22px;color:white;text-align:center}
+.video-panel h2{color:#ffdf80;margin:8px 36px 16px}
+.video-panel video{display:block;width:100%;max-height:65vh;background:#000;border-radius:10px}
+.close-video{position:absolute;right:12px;top:10px;border:0;border-radius:50%;width:38px;height:38px;
+  font-size:20px;font-weight:bold;cursor:pointer;background:#f4d36a;color:#183b29}
+#videoMessage{font-size:.9rem;color:#f8e9c2;line-height:1.5}
+</style>
+<script>
+function openVideo(title, source) {
+  const modal = document.getElementById('videoModal');
+  const player = document.getElementById('videoPlayer');
+  document.getElementById('videoTitle').textContent = title;
+  player.pause();
+  player.removeAttribute('src');
+  player.load();
+  player.src = source;
+  document.getElementById('videoMessage').textContent =
+    'Si la vidéo ne démarre pas, vérifie que le fichier vidéo a bien été ajouté au dépôt GitHub.';
+  modal.classList.add('open');
+  modal.setAttribute('aria-hidden', 'false');
+  player.load();
+  player.play().catch(() => {});
+}
+function closeVideo() {
+  const modal = document.getElementById('videoModal');
+  const player = document.getElementById('videoPlayer');
+  player.pause();
+  player.removeAttribute('src');
+  player.load();
+  modal.classList.remove('open');
+  modal.setAttribute('aria-hidden', 'true');
+}
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape') closeVideo();
+});
+</script>
+
+</body>
+</html>
